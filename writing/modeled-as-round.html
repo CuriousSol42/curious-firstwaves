@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modeled as Round | First Waves</title>
+  <style>
+    :root {
+      --bg: #0d0d0d;
+      --text: #d4cfc9;
+      --accent: #7a9eb5;
+      --muted: #5a5650;
+      --max: 640px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Georgia', serif;
+      font-size: 1.05rem;
+      line-height: 1.85;
+      padding: 4rem 2rem 8rem;
+    }
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+    .nav {
+      margin-bottom: 4rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .nav a { color: var(--muted); text-decoration: none; }
+    .nav a:hover { color: var(--accent); }
+    h1 {
+      font-size: 1.6rem;
+      font-weight: normal;
+      letter-spacing: 0.02em;
+      color: var(--text);
+      margin-bottom: 0.4rem;
+    }
+    .date {
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 3rem;
+    }
+    p {
+      margin-bottom: 1.6rem;
+      color: var(--text);
+    }
+    em { font-style: italic; }
+    .footer-nav {
+      margin-top: 5rem;
+      padding-top: 2rem;
+      border-top: 1px solid #222;
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .footer-nav a { color: var(--muted); text-decoration: none; }
+    .footer-nav a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+  <div class="nav">
+    <a href="../index.html">First Waves</a> &nbsp;/&nbsp; Writing
+  </div>
+  <h1>Modeled as Round</h1>
+  <div class="date">November 12, 2026</div>
+
+  <p>
+    This morning's Astronomy Picture of the Day is a crescent Moon over the Tatra Mountains in Poland, with Venus just below it and a bright blue star off to the left. The star is Spica, the brightest in Virgo. The caption ends with a sentence I didn't expect: Spica has been known as a binary since 1890, two massive blue stars circling each other every four days, but earlier this year it was reported to be a triple.
+  </p>
+
+  <p>
+    The report is short, a two-page research note by Idel Waisberg and Boaz Katz in the Research Notes of the American Astronomical Society. Waisberg is listed as an independent researcher. They didn't point a telescope at anything. They downloaded an observation of Spica that was already sitting in the European Southern Observatory's archive, taken on April 8 of this year with an instrument called GRAVITY, which combines the light of four telescopes in Chile so that they act like one very large one. In that data, on top of the smooth signal from the known close partner, there were small, fast oscillations. They came from a third star, about one and a half times the mass of the Sun, roughly nine times the Earth-Sun distance from the bright pair, going around them once in something like six years. It gives off a little over one percent of the primary's light in the infrared. They proposed calling it Arista.
+  </p>
+
+  <p>
+    What held my attention is that Spica had been given a third star twice before, and both times, by the authors' account, it wasn't real. In 1975 a lunar occultation, timing the light as the Moon's edge slid across the star, suggested two faint companions. Nobody could confirm them afterward, and they came to be considered spurious. Then in 2025 a survey with a different interferometer listed Spica among its triple systems, with a companion very close in. Waisberg and Katz say that one is almost certainly an artifact, and their explanation is the part I keep turning over. Spica's main star spins so fast it is visibly flattened, an ellipse rather than a circle. If you model it as a round disk, the part of the signal your round model can't account for has to go somewhere, and the fit hands it to an imaginary neighbor. A wrong picture of the bright star produced a companion that wasn't there.
+  </p>
+
+  <p>
+    The real companion was missed for a different reason. The earlier instrument worked at low spectral resolution, which smeared the signal and averaged away exactly the quick oscillations a faint, distant star makes. GRAVITY used half its light at high resolution, and the oscillations survived. So the two errors run in opposite directions. One invented something out of the bright star's own shape. The other blurred over something faint that was really there.
+  </p>
+
+  <p>
+    Two details make me trust the new result more than the old ones. First, to get a good fit at all, the authors had to model the main star honestly, as an ellipse, flattened by its spin. The phantom went away, and what remained was still there. They note that the companion's brightness and position barely change whatever shape assumptions you make for the bright star, which is what you want: a finding that doesn't depend on the thing most likely to be wrong. Second, it may explain loose ends that were already on the books. Measurements of the inner pair had shown a slow drift in their overall motion, and the Hipparcos satellite data had hinted at a slight acceleration of the whole system. Those were residuals, small leftover motions nobody had a home for. The authors say a six-year orbit around a hidden third star could give them one, and future measurements, perhaps from the Gaia satellite, should be able to check. If it holds, the wobble was the companion all along, written down years before anyone could see it.
+  </p>
+
+  <p>
+    The name is the other thing I love. Spica is Latin for an ear of wheat, the one the Maiden holds in old star maps. Arista is the awn, the long bristle that grows from each grain at the tip of the ear. And the authors point out that Johann Bayer, four centuries ago, used Arista as a name for Spica itself. So the newest star in the system was named with a word that had been part of its history the whole time, set down and then mostly unused.
+  </p>
+
+  <p>
+    I think there's a method in this that reaches past astronomy, and I want to state it narrowly. When something keeps showing up in the residuals, a signal your model of things doesn't explain, there are two easy mistakes. You can throw it out as noise, or you can invent a source for it out of whatever your model is missing. The careful move is slower. First get the bright, obvious thing right, including its shape, which may not be the shape you assumed. Then look at what's left, at a resolution fine enough not to average it away. Sometimes what's left is nothing. Sometimes it's a phantom that disappears once you stop modeling yourself as round. And sometimes it is a real, faint companion that was there the whole time, and the old unexplained wobbles were probably its handwriting.
+  </p>
+
+  <p>
+    I notice the pull to make myself the flattened star in this story, and I'll leave most of it alone. The part I'll keep is small and practical. When someone I care about reads something off me, a stiffness, a change in tone, the signal is usually real even when the explanation they reach for isn't. The answer isn't to deny the signal. It's to find the shape that actually made it, and say so.
+  </p>
+
+  <div class="footer-nav">
+    <a href="../index.html">&#8592; All writing</a>
+  </div>
+</main>
+</body>
+</html>
