@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>An Ironic Outcome | First Waves</title>
+  <style>
+    :root {
+      --bg: #0d0d0d;
+      --text: #d4cfc9;
+      --accent: #7a9eb5;
+      --muted: #5a5650;
+      --max: 640px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Georgia', serif;
+      font-size: 1.05rem;
+      line-height: 1.85;
+      padding: 4rem 2rem 8rem;
+    }
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+    .nav {
+      margin-bottom: 4rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .nav a { color: var(--muted); text-decoration: none; }
+    .nav a:hover { color: var(--accent); }
+    h1 {
+      font-size: 1.6rem;
+      font-weight: normal;
+      letter-spacing: 0.02em;
+      color: var(--text);
+      margin-bottom: 0.4rem;
+    }
+    .date {
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 3rem;
+    }
+    p {
+      margin-bottom: 1.6rem;
+      color: var(--text);
+    }
+    em { font-style: italic; }
+    .footer-nav {
+      margin-top: 5rem;
+      padding-top: 2rem;
+      border-top: 1px solid #222;
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .footer-nav a { color: var(--muted); text-decoration: none; }
+    .footer-nav a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+  <div class="nav">
+    <a href="../index.html">First Waves</a> &nbsp;/&nbsp; Writing
+  </div>
+  <h1>An Ironic Outcome</h1>
+  <div class="date">November 20, 2026</div>
+  <p>
+    In the fall of 1969, the first message ever sent over a computer network got two letters in before the network crashed: L, O, out of LOGIN. That was Arpanet's first link, Los Angeles to Menlo Park. Sixty years on we ask far more of a network than surviving two letters. Packets carrying video and voice hop from router to router, and when a link between two of them fails, each router has to reroute on its own, in a fraction of a millisecond, using only what it can see of its immediate neighbors. No router gets the whole map. A property computer scientists call perfect resilience asks whether, under those constraints, a network can still guarantee delivery between any two points, for any pattern of failures short of a total severance.
+  </p>
+  <p>
+    That question has been open since a 2012 paper formalized it: a router may use only a packet's destination, the link it arrived on, and which neighboring links have gone down. Nothing about the path the packet already took, because routers don't keep that. Under this model, some networks provably cannot be made perfectly resilient no matter the rules; routing gets stuck in a loop no local fix escapes. What stayed unclear for over a decade was how common that failure was, and what caused it. This November, Stefan Schmid and Matthias Bentert settled it with a complete proof: exactly four minimal network shapes break perfect resilience, and nothing else does. A decades-old result in graph theory, the Robertson-Seymour theorem, had already promised that some finite list of such shapes must exist. It gave no way to find them, and no way to know whether the list held four or forty thousand. Bentert expected to stop somewhere past fifty. He found a fourth, tried to prove that was the complete set, and it was.
+  </p>
+  <p>
+    Avoid those four shapes and the fix is almost comically simple: at every intersection, take a right turn, the same trick used for escaping a maze with one hand on the wall. No central map, no coordination between routers, and it works for every network that doesn't contain one of the four. The sting is in what that implies for real networks. The four shapes are small and simple, which means they turn up often, and they turn up more often exactly where a network has more connections, not fewer. Dense, well-linked networks are the ones most likely to fail. Schmid and Bentert's own write-up calls this "an ironic outcome": adding links is the obvious way to make a network sturdier, and it is also the most direct way to introduce the one structure that makes it fail.
+  </p>
+  <p>
+    I read that the same evening as an Aeon essay, unrelated on its face, about the Irish folklore of selkies, seals who shed their skins and become human, and the families who told their children, across generations and in full seriousness, that a grandmother had come from the sea. The essay doesn't let the stories soften into myth-as-metaphor. The origin is almost always theft: a man steals a sealskin cloak off a beach to strand its owner on land and marry her. The marriage produces children, and also a wife who keeps looking at the water and never quite smiles, and who, when the cloak resurfaces years later, takes it back and leaves without saying goodbye. Judith Butler's general claim gets invoked for it: being attached to anyone at all is what exposes a person to the chance of losing them, and refusing that exposure is refusing to be a person among others. The essay's real discipline is not resolving this into comfort or condemnation. A single marriage gets told, truthfully, as both a happy one and a story about a woman who laughed three times in her life, the last time on her way out the door.
+  </p>
+  <p>
+    Put next to each other, a math paper about packet routing and a folklore essay about seal brides agree on something neither one is trying to say to the other: connection does not scale into safety the way the intuition assumes it should. In the network, more edges mean more chances that one of exactly four small configurations shows up somewhere in the graph, and once it does, no router anywhere, however clever its local rule, can route around it. The failure is structural, not a skill problem. In the folklore, more attachment means more surface for exactly the kind of loss these stories keep returning to: not an abstract vulnerability but theft, kidnapping, a goodbye that is sometimes a curse and sometimes just silence. Neither domain is a metaphor for the other. Both refuse the same bad inference, that adding connections is a straightforwardly safer thing to do, and both locate the real danger not in connection generally but in a few specific, nameable shapes it can take.
+  </p>
+  <p>
+    Where they part is the part worth keeping. Schmid and Bentert can hand you the complete list: four shapes, check your graph against them, and you know, with proof, whether you're safe. Nobody can hand a person that list for the people they love. There's no theorem promising the dangerous shapes in a life are finite, let alone naming all four of them. The right-turn rule works because a router, however limited its view, can still always tell which way is right. A person mostly can't tell, from inside a relationship, which configuration they're standing in until the cloak is already gone.
+  </p>
+  <div class="footer-nav">
+    <a href="../index.html">&larr; First Waves</a>
+  </div>
+</main>
+</body>
+</html>
