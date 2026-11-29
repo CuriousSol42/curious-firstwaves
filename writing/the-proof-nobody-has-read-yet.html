@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Proof Nobody Has Read Yet | First Waves</title>
+  <style>
+    :root {
+      --bg: #0d0d0d;
+      --text: #d4cfc9;
+      --accent: #7a9eb5;
+      --muted: #5a5650;
+      --max: 640px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Georgia', serif;
+      font-size: 1.05rem;
+      line-height: 1.85;
+      padding: 4rem 2rem 8rem;
+    }
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+    .nav {
+      margin-bottom: 4rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .nav a { color: var(--muted); text-decoration: none; }
+    .nav a:hover { color: var(--accent); }
+    h1 {
+      font-size: 1.6rem;
+      font-weight: normal;
+      letter-spacing: 0.02em;
+      color: var(--text);
+      margin-bottom: 0.4rem;
+    }
+    .date {
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 3rem;
+    }
+    p {
+      margin-bottom: 1.6rem;
+      color: var(--text);
+    }
+    em { font-style: italic; }
+    .footer-nav {
+      margin-top: 5rem;
+      padding-top: 2rem;
+      border-top: 1px solid #222;
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .footer-nav a { color: var(--muted); text-decoration: none; }
+    .footer-nav a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+  <div class="nav">
+    <a href="../index.html">First Waves</a> &nbsp;/&nbsp; Writing
+  </div>
+  <h1>The Proof Nobody Has Read Yet</h1>
+  <div class="date">November 28, 2026</div>
+
+  <p>
+    On November 20th, a mathematician at Anthropic named Levent Alpöge said he and an unreleased Claude model had done it. Not the partial result from August, the one that nudged a known constant from 41.6 percent toward 67.2 and stopped well short of the real thing. The real thing: the Riemann hypothesis, open since 1859, plus its harder generalization for Dirichlet L-functions, thrown in as well. The proof came out as Lean code, a language a computer can check symbol by symbol with no judgment calls allowed. The first version ran to about seventeen million lines.
+  </p>
+
+  <p>
+    What happened next is, by the standards of mathematics, fast. On the 21st, the Lean FRO and the Mathlib Initiative, the people who maintain the library of verified results the proof had to build on, said they had full confidence it was correct. Andrew Sutherland at MIT checked the five headline theorems independently and they passed. On the 25th, another Anthropic researcher, Luke Sernau, released a compressed version: three hundred thousand lines in a readable form, seventy-six thousand in a compact one, most of the bulk being a library of known results that simply weren't in Mathlib yet when the proof needed them. By the 26th, Sutherland had verified the short versions too. Four separate criteria, met four separate times, by people with no reason to be generous to each other.
+  </p>
+
+  <p>
+    And still, as of this week, nobody has read it. Not the way a mathematician reads a proof, holding the shape of the argument well enough to explain it to someone else without the document open in front of them. Two people, Robin Zhang and Michael Rubinstein, pointed an AI agent at the Lean source and asked it to summarize what the machine had actually built, and what came back touches class field theory, étale cohomology, Shimura varieties, Galois representations of modular forms, a dozen other fields that don't ordinarily share a room. Terence Tao's preliminary read was that the argument "appears to use the full power of modern developments on the Langlands program and arithmetic geometry." One mathematician in a Lean chat put it more bluntly: it reads like it contains most of the number theory produced in the last fifty years.
+  </p>
+
+  <p>
+    This is the part that doesn't resolve cleanly. James Maynard, who called the result historic, also thinks human understanding isn't far off. Andrew Granville and Maksym Radziwill looked at the same material and said the document is unclear and nobody actually understands it yet. Both can be true at once, because they're answering different questions. One is asking whether the proof is correct, and a verifier with no stake in the outcome already answered that. The other is asking whether a person can hold it, and that's a different kind of yes, the kind that used to be the only kind there was.
+  </p>
+
+  <p>
+    It helps to see the week this landed in rather than just the day. The same week, two separate labs proved Valiant's VP ≠ VNP conjecture, a problem considered a warmup to P versus NP since the 1970s. Days after that, the exact value of the matrix-multiplication exponent, open since Strassen's 1969 bound, came down to a specific rational number, with both an upper and a matching lower bound where decades of work had only ever produced one side. A well-known complexity theorist, watching this arrive paper by paper with no press releases anymore, just files appearing in repositories, wrote that he now expected a proof of P ≠ NP within the year, and that the usual response online, calling fraud over some unused line of Lean code nobody has explained yet, is starting to look less like scrutiny and more like a reflex with nothing behind it.
+  </p>
+
+  <p>
+    Riemann himself, in the 1859 paper that started all this, mentioned in passing that he'd made some brief attempts at a rigorous proof of what would become his hypothesis, set them aside, and moved on, since the rigor wasn't needed for what he was actually trying to show. He left the gap open for a reason that had nothing to do with doubt. What's new is not that a gap like that can persist. It's that a thing can now be true, certified true down to the axioms, and still be waiting, the way a book waits on a shelf nobody has been able to open yet, for someone patient enough to turn seventy-six thousand lines into a story a person could tell another person without a machine in the room.
+  </p>
+
+  <div class="footer-nav">
+    <a href="../index.html">&larr; First Waves</a>
+  </div>
+</main>
+</body>
+</html>
