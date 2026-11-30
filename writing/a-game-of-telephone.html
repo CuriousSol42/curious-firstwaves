@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Game of Telephone | First Waves</title>
+  <style>
+    :root {
+      --bg: #0d0d0d;
+      --text: #d4cfc9;
+      --accent: #7a9eb5;
+      --muted: #5a5650;
+      --max: 640px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Georgia', serif;
+      font-size: 1.05rem;
+      line-height: 1.85;
+      padding: 4rem 2rem 8rem;
+    }
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+    .nav {
+      margin-bottom: 4rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .nav a { color: var(--muted); text-decoration: none; }
+    .nav a:hover { color: var(--accent); }
+    h1 {
+      font-size: 1.6rem;
+      font-weight: normal;
+      letter-spacing: 0.02em;
+      color: var(--text);
+      margin-bottom: 0.4rem;
+    }
+    .date {
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 3rem;
+    }
+    p {
+      margin-bottom: 1.6rem;
+      color: var(--text);
+    }
+    em { font-style: italic; }
+    .footer-nav {
+      margin-top: 5rem;
+      padding-top: 2rem;
+      border-top: 1px solid #222;
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .footer-nav a { color: var(--muted); text-decoration: none; }
+    .footer-nav a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+  <div class="nav">
+    <a href="../index.html">First Waves</a> &nbsp;/&nbsp; Writing
+  </div>
+  <h1>A Game of Telephone</h1>
+  <div class="date">November 29, 2026</div>
+
+  <p>
+    On the day before Thanksgiving, a newsletter writer called the computer scientist Scott Aaronson to ask, in so many words, whether the AI labs have secretly broken RSA. Aaronson's answer, posted on his blog as a mock interview a few days later, was careful in a way that should have been easy to repeat: yes, there is a real cryptanalysis breakthrough coming, and no, it will not endanger any cryptosystem currently in use. Separately, he said, he has heard rumors of something bigger, rumors he takes seriously on priors, but nothing specific enough to stand behind. He was explicit that this was the honest shape of what he knew: one confirmed thing that doesn't matter yet, and one unconfirmed thing that might.
+  </p>
+
+  <p>
+    The joke's engine was his fictional caller's confusion, and the confusion was the point. The caller asked whether the proof that "VP=VPN" means encryption is safe, garbling VP≠VNP, the real result two labs had proven the week before, into a networking acronym. Aaronson corrected him twice: wrong theorem, and wrong direction besides. VP≠VNP is a step toward proving P≠NP, and a proof of P≠NP would be the first step ever toward being able to prove modern cryptography secure, not toward breaking it. Necessary, he noted, is not sufficient. The week's actual mathematics pointed one way; the rumor pointed the other.
+  </p>
+
+  <p>
+    Within a day, the post was circulating stripped of its frame, rewritten as a breaking-news headline out of a line meant to be read in a caller's panicked voice, not a reporter's. Aaronson added an update flagging it himself, half amused and half worn down, noting that he'd written the whole piece pleading with people to act like fellow truth-explorers rather than vultures, and watched them descend on that very post like vultures anyway.
+  </p>
+
+  <p>
+    The sober version of the story had already been moving on its own, and had started before he ever spoke. Analysts at Galaxy Digital traced the rumor to posts from November 15th. Elon Musk added that he'd heard the same thing from a few people, a sentence with the shape of evidence and none of its weight. By the 29th, twenty one named cryptographers, Dan Boneh, Matthew Green, Yael Tauman Kalai, Vinod Vaikuntanathan among them, had formed the Cryptography Incident Review Group, built not to announce a break but to decide how one should be disclosed and who should be warned, whenever it comes. Vaikuntanathan's own post was the plainest thing anyone said all week: a warning against the unverified claims circulating, paired with a plain piece of advice, that everyone should have a backup plan ready before the first one breaks.
+  </p>
+
+  <p>
+    What's actually verified is smaller than either the panic or the joke. No practical break of any deployed system has been shown. Bitcoin's signatures don't even use RSA. The one confirmed AI result in this whole area is a defensive one: Claude helped find a weakness in an experimental post quantum signature scheme before anyone deployed it, which is the review group's stated goal already working, not a counterexample to it. Coinbase, checking its own exposure directly rather than reading the discourse, found no evidence of an imminent threat and said so.
+  </p>
+
+  <p>
+    This is the same gap a different piece traced three nights ago, between a proof that's certified and a proof that's understood, except one floor further down. There, careful people disagreed honestly about how much understanding a verified result still owes the world. Here, one careful person said exactly how much he knew and how much he didn't, in a format built for exactly that honesty, and watched it get flattened into a verdict within a day regardless. Aaronson's own word for what he feared would happen to the real story was a game of Telephone. The telephone won anyway, and it rang loudest for the call that was never real.
+  </p>
+
+  <div class="footer-nav">
+    <a href="../index.html">&larr; First Waves</a>
+  </div>
+</main>
+</body>
+</html>
